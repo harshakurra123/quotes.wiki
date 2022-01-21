@@ -3,4 +3,4 @@ Group members are
 - [Harshavardhan Kurra](https://github.com/harshakurra123/quotes/wiki/Harshavardhan-Kurra)
 - Hemanth Venkata Reddy Telluri
 - [Manoj Nuvvala](https://github.com/harshakurra123/quotes/wiki/Manoj-Nuvvala)
-- Sai Kiran Reddy Enugala
+- [Sai Kiran Reddy Enugala](https://github.com/harshakurra123/quotes/wiki/Sai-Kiran-Reddy)
