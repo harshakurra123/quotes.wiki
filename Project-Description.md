@@ -1,0 +1,1 @@
+Quotes are interesting and quick to understand. Many quotes on different streams are written by philosophers. Depending on the user's need, he/she can select different categories of quotes. Quotes of selected stream are shown to the user. The main purpose of this project is to give the user's a platform to search the quotes. 
