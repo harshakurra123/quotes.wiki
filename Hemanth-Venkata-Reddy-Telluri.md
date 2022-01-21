@@ -1,0 +1,2 @@
+The date is Thursday, January 20th, 2022. From 7:00 p.m. to 8:50 p.m.,<br>
+I was at a meeting with my group to discuss the project. we allotted the project work to each person in the project. my part of the project is the backend developer.
