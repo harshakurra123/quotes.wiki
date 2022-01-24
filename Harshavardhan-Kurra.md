@@ -1,4 +1,8 @@
 Harshavardhan Kurra
+Monday, January 24, 2022
+- Worked on authentication of our application.
+- Here is the link of resource.
+[https://docs.djangoproject.com/en/4.0/topics/auth/default/](https://docs.djangoproject.com/en/4.0/topics/auth/default/)
 
 Thursday, January 20, 2022
 - Created wiki pages of project description and group organization with content
