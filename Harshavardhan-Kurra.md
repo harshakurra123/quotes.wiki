@@ -1,6 +1,7 @@
 Harshavardhan Kurra
 Saturday, January 29, 2022
 - Worked on setup of the project.
+{https://realpython.com/django-setup/}(https://realpython.com/django-setup/)
 
 Friday, January 28, 2022
 - Worked on auth0 authentication on the node.js app
