@@ -1,4 +1,11 @@
 Harshavardhan Kurra
+Tuesday, February 8, 2022
+- Deployed the application successfully using heroku.
+Monday, February 7, 2022
+- Postgresql setup for dev and prod development done.
+Friday, February 4, 2022
+- designed database tables
+- created models for the db tables
 Saturday, January 29, 2022
 - Worked on setup of the project.
 [https://realpython.com/django-setup/](https://realpython.com/django-setup/)
