@@ -1,5 +1,20 @@
 # welcome to Hemanth Venkata Reddy Telluri wiki page
 
+02/09/2022, Tuesday
+* worked on Heroku deployment
+
+02/07/2022, Monday
+* worked on page layout
+
+02/04/2022, Friday
+* worked on Database setup
+
+01/29/2022, Saturday
+* Worked on the project setup: https://realpython.com/django-setup/
+
+01/29/2022, Friday
+* Worked on  authentication
+
 The date is 1/24/2022, Monday
 * All of my group members discussed Authentication systems. we searched for information on authentication.
 * links we went through- https://auth0.com/docs/quickstart/webapp/django/01-login 
