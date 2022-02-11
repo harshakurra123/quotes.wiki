@@ -1,6 +1,10 @@
 # welcome to Hemanth Venkata Reddy Telluri wiki page
 
-02/09/2022, Tuesday
+02/10/2022, Thursday
+* worked on frontend page for showing quote category
+https://github.com/harshakurra123/quotes/commit/310ccb63e404526d18be102b272a6bd2b34c76f2 
+
+02/09/2022, Wednesday
 * worked on Heroku deployment
 
 02/07/2022, Monday
