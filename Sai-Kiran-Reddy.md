@@ -1,11 +1,20 @@
 # Welcome to Sai Kiran Reddy Enugala Wiki page
+- Thursday, February 10, 2022
+completed backend get api for quote category.
+https://github.com/harshakurra123/quotes/commit/216cba6464f0257792db783072df9c0d7eeb44fe 
+completed serializer for quote category api.
+https://github.com/harshakurra123/quotes/commit/076181bf361f605b361540e4f3f540ee647279cd 
 
-- Thursday, January 20, 2022.<br>
-I have added testing description for our project .
-- Friday, January 21, 2022<br>
-I have started my wiki page on this day. Soon I will be updating my wiki.
+- Friday, February 4, 2022
+Worked with team on finalizing the database tables
+
 - Monday, January 24,2022 <br>
 We have discussed about authentication system. we have discussed about the authentication stack. 
 resource- https://docs.djangoproject.com/en/4.0/topics/auth/default/ 
 
+- Friday, January 21, 2022<br>
+I have started my wiki page on this day. Soon I will be updating my wiki.
+
+- Thursday, January 20, 2022.<br>
+I have added testing description for our project .
 
