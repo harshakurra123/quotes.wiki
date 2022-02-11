@@ -6,6 +6,7 @@ https://github.com/harshakurra123/quotes/commit/310ccb63e404526d18be102b272a6bd2
 
 02/09/2022, Wednesday
 * worked on Heroku deployment
+link for website: https://quotes-life.herokuapp.com/ 
 
 02/07/2022, Monday
 * worked on page layout
