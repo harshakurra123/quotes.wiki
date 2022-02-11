@@ -1,8 +1,7 @@
 # Welcome to Sai Kiran Reddy Enugala Wiki page
 - Thursday, February 10, 2022
 completed backend get api for quote category.
-https://github.com/harshakurra123/quotes/commit/216cba6464f0257792db783072df9c0d7eeb44fe 
-
+https://github.com/harshakurra123/quotes/commit/216cba6464f0257792db783072df9c0d7eeb44fe <br>
 completed serializer for quote category api.
 https://github.com/harshakurra123/quotes/commit/076181bf361f605b361540e4f3f540ee647279cd 
 
