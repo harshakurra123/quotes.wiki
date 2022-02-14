@@ -1,4 +1,5 @@
 Harshavardhan Kurra
+
 Friday, February 11, 2022
 - Integrate Auth0 with application.
 [https://github.com/harshakurra123/quotes/commit/1108103bc14c56a27581b17bc3a44776fef4e454](https://github.com/harshakurra123/quotes/commit/1108103bc14c56a27581b17bc3a44776fef4e454)
