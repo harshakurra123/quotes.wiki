@@ -1,5 +1,9 @@
 Harshavardhan Kurra
 
+Tuesday, February 15, 2022
+- Implement logout feature for application using Auth0
+[https://github.com/harshakurra123/quotes/commit/14c50aa841d513c346defe7fc16dfd96dbc5004b](https://github.com/harshakurra123/quotes/commit/14c50aa841d513c346defe7fc16dfd96dbc5004b)
+
 Friday, February 11, 2022
 - Integrate Auth0 with application.
 [https://github.com/harshakurra123/quotes/commit/1108103bc14c56a27581b17bc3a44776fef4e454](https://github.com/harshakurra123/quotes/commit/1108103bc14c56a27581b17bc3a44776fef4e454)
