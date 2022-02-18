@@ -1,5 +1,17 @@
 # Welcome to Manoj Nuvvala Wiki page
 
+Thursday, February 17, 2022
+
+- Added home.html page to repo
+- Added images to repo
+
+Saturday, February 12, 2022
+
+- Added swagger package in requirements.txt
+- Included swagger in view.py
+- Added setup of swagger in urls.py
+- Added swagger settings in settings.py
+
 Thursday, February 10, 2022
 
 - Added New HTML file https://github.com/harshakurra123/quotes/blob/main/templates/about.html
