@@ -1,5 +1,9 @@
 Harshavardhan Kurra
 
+Friday, February 18, 2022
+- Created pipeline for application in heroku.
+- Added google analytics to the templates.
+
 Tuesday, February 15, 2022
 - Implement logout feature for application using Auth0
 [https://github.com/harshakurra123/quotes/commit/14c50aa841d513c346defe7fc16dfd96dbc5004b](https://github.com/harshakurra123/quotes/commit/14c50aa841d513c346defe7fc16dfd96dbc5004b)
