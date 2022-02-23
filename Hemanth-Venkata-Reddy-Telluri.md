@@ -1,7 +1,7 @@
 # welcome to Hemanth Venkata Reddy Telluri wiki page
 
 02/23/2022, Wednesday
-* created quote se-badge and added it to the repo
+* created codasy badge and added it to the repo
 
 02/21/2022, Monday
 * worked on code integration
