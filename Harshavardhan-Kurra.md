@@ -1,5 +1,10 @@
 Harshavardhan Kurra
 
+Tuesday, Febraury 22. 2022
+- Added logic for login and logout in home page
+[https://github.com/harshakurra123/quotes/commit/243af88024eaa56dd51e86e5bf5bffdc65b762f3](https://github.com/harshakurra123/quotes/commit/243af88024eaa56dd51e86e5bf5bffdc65b762f3)
+- Added views and links in about.html
+
 Friday, February 18, 2022
 - Created pipeline for application in heroku.
 - Added google analytics to the templates.
