@@ -1,6 +1,10 @@
 Harshavardhan Kurra
 
-Tuesday, Febraury 22. 2022
+Wednesday, February 23, 2022
+- Added icons and swagger links to home page.
+[https://github.com/harshakurra123/quotes/commit/71e70b4fe2fe4c77f4b6b88c3cc67888021c6b1a](https://github.com/harshakurra123/quotes/commit/71e70b4fe2fe4c77f4b6b88c3cc67888021c6b1a)
+
+Tuesday, February 22. 2022
 - Added logic for login and logout in home page
 [https://github.com/harshakurra123/quotes/commit/243af88024eaa56dd51e86e5bf5bffdc65b762f3](https://github.com/harshakurra123/quotes/commit/243af88024eaa56dd51e86e5bf5bffdc65b762f3)
 - Added views and links in about.html
