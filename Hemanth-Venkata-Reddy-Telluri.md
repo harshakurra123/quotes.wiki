@@ -1,5 +1,13 @@
 # welcome to Hemanth Venkata Reddy Telluri wiki page
 
+02/21/2022, Monday
+worked on code integration
+
+02/18/2022, Friday
+worked on home  page
+https://quotes-life.herokuapp.com/
+
+
 02/16/2022, Wednesday
 * updated repo link and RFP link in the index page
 link for the website: https://quotes-life.herokuapp.com/ 
