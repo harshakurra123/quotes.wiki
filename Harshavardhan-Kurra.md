@@ -1,5 +1,10 @@
 Harshavardhan Kurra
 
+Friday, February 25, 2022
+- Added unit tests to application.
+- Worked on codacy coverage.
+[https://github.com/harshakurra123/quotes/commit/022004a021ffdcbf01aab4d4c49e76672bdfb977](https://github.com/harshakurra123/quotes/commit/022004a021ffdcbf01aab4d4c49e76672bdfb977)
+
 Wednesday, February 23, 2022
 - Added icons and swagger links to home page.
 [https://github.com/harshakurra123/quotes/commit/71e70b4fe2fe4c77f4b6b88c3cc67888021c6b1a](https://github.com/harshakurra123/quotes/commit/71e70b4fe2fe4c77f4b6b88c3cc67888021c6b1a)
