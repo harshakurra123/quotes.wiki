@@ -1,4 +1,12 @@
 # Welcome to Sai Kiran Reddy Enugala Wiki page
+- Tuesday, February 22, 2022 
+add static and images url to settings .
+https://github.com/harshakurra123/quotes/commit/c8347e9a26017c4fa365479276ed5a737fcfbf9c
+
+- Tuesday, February 22, 2022 
+add static root to url's .
+https://github.com/harshakurra123/quotes/commit/b7e19ec65fa6a52d1ca14c554c20069538af40e4
+
 - Thursday, February 10, 2022
 completed backend get api for quote category.
 https://github.com/harshakurra123/quotes/commit/216cba6464f0257792db783072df9c0d7eeb44fe <br>
