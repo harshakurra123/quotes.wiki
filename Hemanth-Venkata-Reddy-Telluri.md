@@ -1,4 +1,10 @@
-# welcome to Hemanth Venkata Reddy Telluri wiki page
+# welcome to Hemanth Venkata Reddy Telluri wiki 
+
+02/25/2022, Friday
+worked along with teammate
+* changed database settings
+*  Added code coverage report file
+*  Added urls for report 
 
 02/23/2022, Wednesday
 * created codasy badge and added it to the repo
