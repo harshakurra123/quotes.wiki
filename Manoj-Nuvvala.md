@@ -1,5 +1,12 @@
 # Welcome to Manoj Nuvvala Wiki page
 
+Friday, February 25, 2022
+
+- changed database settings
+- Added code coverage report file
+- Added urls for report
+- Added view for code coverage report
+
 Thursday, February 17, 2022
 
 - Added home.html page to repo
