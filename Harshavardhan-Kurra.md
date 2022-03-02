@@ -1,5 +1,9 @@
 Harshavardhan Kurra
 
+Tuesday, March 1, 2022
+- Added single quote logic in home page.
+[https://github.com/harshakurra123/quotes/commit/9d32c0046b4e1aac1270cf777c6f7ced5f10d3aa](https://github.com/harshakurra123/quotes/commit/9d32c0046b4e1aac1270cf777c6f7ced5f10d3aa)
+
 Friday, February 25, 2022
 - Added unit tests to application.
 - Worked on codacy coverage.
