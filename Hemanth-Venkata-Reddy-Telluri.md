@@ -1,7 +1,10 @@
 # welcome to Hemanth Venkata Reddy Telluri wiki 
 
+03/02/2022, Wednesday
+* worked on list pages for list quotes
+
 02/25/2022, Friday
-worked along with teammate
+* worked along with teammate
 * changed database settings
 *  Added code coverage report file
 *  Added urls for report 
