@@ -1,4 +1,21 @@
 # Welcome to Sai Kiran Reddy Enugala Wiki page
+- Wednesday, march 2, 2022 <br>
+added list page for list quotes 
+https://github.com/harshakurra123/quotes/commit/ccce47fcab163978ebf83b711ca650520535b8fb
+
+- Tuesday, march 1, 2022 <br>
+added backend view for list quotes api
+https://github.com/harshakurra123/quotes/commit/64410e568d2b738a8e3db90f99feac8e3e023f70
+
+- Monday, February 28, 2022 <br>
+worked with teammate harsha to add single quote in home page .
+https://github.com/harshakurra123/quotes/commit/9d32c0046b4e1aac1270cf777c6f7ced5f10d3aa
+
+- Friday, February 25, 2022<br>
+Worked with my teammate Manoj in  adding code coverage report file.
+https://github.com/harshakurra123/quotes/commit/4d9d9cbd3984edd65a03d75ebf83bd50a665e0dd
+
+
 - Tuesday, February 22, 2022 <br>
 add static and images url to settings .
 https://github.com/harshakurra123/quotes/commit/c8347e9a26017c4fa365479276ed5a737fcfbf9c
