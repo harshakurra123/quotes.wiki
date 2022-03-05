@@ -2,6 +2,7 @@
 
 03/04/2022, Friday
 * worked on frontend page for add quote
+
 03/02/2022, Wednesday
 * worked on list pages for list quotes
 
