@@ -1,5 +1,12 @@
 Harshavardhan Kurra
 
+Friday, March 25, 2022
+- Worked on backend api for edit quotes.
+[https://github.com/harshakurra123/quotes/commit/99054c41627a1690dd8bc268c61f909c6f76f9e0](https://github.com/harshakurra123/quotes/commit/99054c41627a1690dd8bc268c61f909c6f76f9e0)
+
+Wednesday, March 23, 2022
+- Worked on editquote frontend page
+
 Tuesday, March 1, 2022
 - Added single quote logic in home page.
 [https://github.com/harshakurra123/quotes/commit/9d32c0046b4e1aac1270cf777c6f7ced5f10d3aa](https://github.com/harshakurra123/quotes/commit/9d32c0046b4e1aac1270cf777c6f7ced5f10d3aa)
