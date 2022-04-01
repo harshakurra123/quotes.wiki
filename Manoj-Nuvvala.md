@@ -1,5 +1,17 @@
 # Welcome to Manoj Nuvvala Wiki page
 
+Friday. Apr 1, 2022
+
+- Added new html page repleasing old own
+
+Monday Mar 25, 2022
+
+- Added edit quote changes to view quotes.html along with harsha Kurra
+
+Friday, March 4, 2022
+
+- resolved conflicts in list and home.html
+
 Friday, February 25, 2022
 
 - changed database settings
