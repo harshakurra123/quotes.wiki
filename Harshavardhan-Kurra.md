@@ -1,5 +1,9 @@
 Harshavardhan Kurra
 
+Monday, March 28, 2022
+- Fixed the bugs in fevicon, link to us.html
+[https://github.com/harshakurra123/quotes/commit/cbdb82a298faa999d03f281fa8f519cbcc58e260](https://github.com/harshakurra123/quotes/commit/cbdb82a298faa999d03f281fa8f519cbcc58e260)
+
 Friday, March 25, 2022
 - Worked on backend api for edit quotes.
 [https://github.com/harshakurra123/quotes/commit/99054c41627a1690dd8bc268c61f909c6f76f9e0](https://github.com/harshakurra123/quotes/commit/99054c41627a1690dd8bc268c61f909c6f76f9e0)
